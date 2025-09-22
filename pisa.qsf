@@ -1,0 +1,53 @@
+set_global_assignment -name FAMILY "Cyclone II"
+set_global_assignment -name DEVICE EP2C70F896C6
+
+# Add VHDL sources
+set_global_assignment -name VHDL_FILE src/addsub.vhd
+set_global_assignment -name VHDL_FILE src/AND8B.vhd
+set_global_assignment -name VHDL_FILE src/AOPDECODER.vhd
+set_global_assignment -name VHDL_FILE src/AREG.vhd
+set_global_assignment -name VHDL_FILE src/busmux21.vhd
+set_global_assignment -name VHDL_FILE src/busmux31.vhd
+set_global_assignment -name VHDL_FILE src/busmux41.vhd
+set_global_assignment -name VHDL_FILE src/busmux51.vhd
+set_global_assignment -name VHDL_FILE src/busmux61.vhd
+set_global_assignment -name VHDL_FILE src/busmux71.vhd
+set_global_assignment -name VHDL_FILE src/busmux313.vhd
+set_global_assignment -name VHDL_FILE src/busmux318.vhd
+set_global_assignment -name VHDL_FILE src/PREINSTDEC.vhd
+set_global_assignment -name VHDL_FILE src/QDIVDEC.vhd
+set_global_assignment -name VHDL_FILE src/RDIVDEC.vhd
+set_global_assignment -name VHDL_FILE src/SDIVDEC.vhd
+set_global_assignment -name VHDL_FILE src/dflipflop.vhd
+set_global_assignment -name VHDL_FILE src/EXT.vhd
+set_global_assignment -name VHDL_FILE src/Full_Adder.vhd
+set_global_assignment -name VHDL_FILE src/MEMREG.vhd
+set_global_assignment -name VHDL_FILE src/OR8B.vhd
+set_global_assignment -name VHDL_FILE src/PC.vhd
+set_global_assignment -name VHDL_FILE src/PCADDER.vhd
+set_global_assignment -name VHDL_FILE src/PCEXT.vhd
+set_global_assignment -name VHDL_FILE src/QREG.vhd
+set_global_assignment -name VHDL_FILE src/RF.vhd
+set_global_assignment -name VHDL_FILE src/RFregister.vhd
+set_global_assignment -name VHDL_FILE src/SHLSHA.vhd
+set_global_assignment -name VHDL_FILE src/TENADDER.vhd
+set_global_assignment -name VHDL_FILE src/THREEADDER.vhd
+set_global_assignment -name VHDL_FILE src/XOR8B.vhd
+set_global_assignment -name VHDL_FILE src/DIV.vhd
+set_global_assignment -name VHDL_FILE src/ALU.vhd
+set_global_assignment -name VHDL_FILE src/MEMDATAREG.vhd
+set_global_assignment -name VHDL_FILE src/DATAPATH.vhd
+set_global_assignment -name VHDL_FILE src/INSTR_MEM.vhd
+set_global_assignment -name VHDL_FILE src/DATA_MEM.vhd
+set_global_assignment -name VHDL_FILE src/TOP.vhd
+set_global_assignment -name VHDL_FILE sim/tb_top.vhd
+set_global_assignment -name TOP_LEVEL_ENTITY TOP
+set_instance_assignment -name VIRTUAL_PIN ON -to CLK
+set_instance_assignment -name VIRTUAL_PIN ON -to RST
+set_instance_assignment -name VIRTUAL_PIN ON -to DBG_DMEM_WREN
+set_instance_assignment -name VIRTUAL_PIN ON -to DBG_DMEM_ADDR[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to DBG_DMEM_DIN[*]
+set_global_assignment -name SDC_FILE constraints/pisa.sdc
+
+# Top-level entity can be set later as needed
+# set_global_assignment -name TOP_LEVEL_ENTITY <your_top_entity>

@@ -1,0 +1,26 @@
+; PISA demo program exercising LOAD/STORE, ALU, BRANCH, SHIFTER
+
+start:
+    ; Load two bytes from data memory bank 0, address 0x00
+    load $r1, 0($r0)      ; r1 <- low byte, r2 <- high byte
+
+    ; Add the two loaded bytes
+    add  $r4, $r1, $r2    ; r4 = r1 + r2
+
+    ; Store result (and the next reg) back to memory at same location
+    store $r4, 0($r0)     ; writes r4 (LSB) and r5 (MSB)
+
+    ; Subtract 2 using ADDQ with mode=1 (subtract)
+    addq $r6, $r4, 2, 1   ; r6 = r4 - 2
+
+    ; Branch to done if result == 0
+    beq  $r6, $r0, done
+
+    ; Otherwise shift left by 1 and skip over NOP
+    shl  $r7, $r6, 1, 1   ; r7 = r6 << 1
+    sk   done
+    nop
+
+done:
+    ; Final store of r7 to same location
+    store $r7, 0($r0)

@@ -1,0 +1,24 @@
+# name	opcode	div	function	mode
+sub	00000	R	01	-
+div	00000	R	10	-
+mul	00000	R	11	-
+or	00001	R	00	-
+and	00001	R	01	-
+xor	00001	R	10	-
+not	00001	R	11	-
+add	00010	R	00	-
+nop	00010	R	01	-
+move	00011	R	00	-
+
+load	00101	Q	-	0
+store	00110	Q	-	0
+addq	01000	Q	-	0
+beq	01011	Q	-	d
+bneq	01100	Q	-	d
+bgt	01101	Q	-	d
+blt	01110	Q	-	d
+shl	01111	Q	-	0
+sha	10000	Q	-	0
+
+sk	11011	S	-	-
+skip	11011	S	-	-

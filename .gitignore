@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Simulation
+work/
+transcript
+vsim.wlf
+*.vcd
+*.wlf
+
+# Quartus build artifacts
+db/
+incremental_db/
+simulation/
+output_files/
+*.qws
+*.srf
+*.rpt
+*.done
+*.summary
+*.cmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
