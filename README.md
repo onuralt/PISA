@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/header-001.png" alt="PISA — Primitive Instruction Set Architecture" width="720"/>
+</p>
+
 # PISA (Primitive Instruction Set Architecture) — Quartus Project
 
 This project reconstructs the PISA datapath, controller, and a Python assembler from the documentation PDF and packages them in a clean Quartus-friendly structure.
