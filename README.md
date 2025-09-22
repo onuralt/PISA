@@ -2,6 +2,14 @@
   <img src="docs/header-001.png" alt="PISA — Primitive Instruction Set Architecture" width="720"/>
 </p>
 
+#
+<p align="center">
+  <a href="#"> <img src="https://img.shields.io/badge/HDL-VHDL-5D2B90?logo=v&logoColor=white" alt="VHDL"/> </a>
+  <a href="#"> <img src="https://img.shields.io/badge/FPGA-Altera%20Cyclone%20II-0E83CD" alt="Cyclone II"/> </a>
+  <a href="#"> <img src="https://img.shields.io/badge/Tools-Quartus%20II%20%7C%20ModelSim-3E8EDE" alt="Tools"/> </a>
+  <a href="#"> <img src="https://img.shields.io/badge/Project-PISA-blueviolet" alt="PISA"/> </a>
+</p>
+
 # PISA (Primitive Instruction Set Architecture) — Quartus Project
 
 This project reconstructs the PISA datapath, controller, and a Python assembler from the documentation PDF and packages them in a clean Quartus-friendly structure.
